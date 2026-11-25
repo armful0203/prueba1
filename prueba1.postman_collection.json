@@ -1,0 +1,309 @@
+{
+  "info": {
+    "name": "Prueba Practica 1 - Biblioteca, Tienda y Empresa",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Libros (CRUD + Caso Especial 1)",
+      "item": [
+        {
+          "name": "Crear Libro 1",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Cien años de soledad\",\n  \"autor\": \"Gabriel García Márquez\",\n  \"genero\": \"Realismo mágico\",\n  \"anioPublicacion\": 1967,\n  \"precio\": 18.50\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/libros",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros"]
+            }
+          }
+        },
+        {
+          "name": "Crear Libro 2",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"El amor en los tiempos del cólera\",\n  \"autor\": \"Gabriel García Márquez\",\n  \"genero\": \"Novela\",\n  \"anioPublicacion\": 1985,\n  \"precio\": 16.00\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/libros",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros"]
+            }
+          }
+        },
+        {
+          "name": "Crear Libro 3",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"La casa de los espíritus\",\n  \"autor\": \"Isabel Allende\",\n  \"genero\": \"Novela\",\n  \"anioPublicacion\": 1982,\n  \"precio\": 15.75\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/libros",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros"]
+            }
+          }
+        },
+        {
+          "name": "Listar Todos los Libros",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/libros",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros"]
+            }
+          }
+        },
+        {
+          "name": "Buscar Libro por ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/libros/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros", "1"]
+            }
+          }
+        },
+        {
+          "name": "Actualizar Libro por ID",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Cien años de soledad (Edición Especial)\",\n  \"autor\": \"Gabriel García Márquez\",\n  \"genero\": \"Realismo mágico\",\n  \"anioPublicacion\": 1967,\n  \"precio\": 22.00\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/libros/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros", "1"]
+            }
+          }
+        },
+        {
+          "name": "Eliminar Libro por ID",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "http://localhost:8081/api/libros/3",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros", "3"]
+            }
+          }
+        },
+        {
+          "name": "Caso Especial 1 - Buscar por Autor",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/libros/autor?nombre=Gabriel García Márquez",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "libros", "autor"],
+              "query": [{ "key": "nombre", "value": "Gabriel García Márquez" }]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Productos (Registro, Listado + Caso Especial 2)",
+      "item": [
+        {
+          "name": "Registrar Producto 1",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Laptop Lenovo\",\n  \"categoria\": \"Electrónica\",\n  \"precio\": 850.00,\n  \"stock\": 5\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/productos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "productos"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Producto 2",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Mouse Inalámbrico\",\n  \"categoria\": \"Accesorios\",\n  \"precio\": 25.00,\n  \"stock\": 20\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/productos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "productos"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Producto 3",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Teclado Mecánico\",\n  \"categoria\": \"Accesorios\",\n  \"precio\": 75.00,\n  \"stock\": 10\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/productos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "productos"]
+            }
+          }
+        },
+        {
+          "name": "Listar Todos los Productos",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/productos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "productos"]
+            }
+          }
+        },
+        {
+          "name": "Caso Especial 2 - Valor Total Inventario",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/productos/total",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "productos", "total"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Empleados (Registro, Listado + Caso Especial 3)",
+      "item": [
+        {
+          "name": "Registrar Empleado 1",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Ana Torres\",\n  \"cargo\": \"Desarrolladora Backend\",\n  \"departamento\": \"Tecnología\",\n  \"salario\": 1800.00\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/empleados",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "empleados"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Empleado 2",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Carlos Mendoza\",\n  \"cargo\": \"Asistente Contable\",\n  \"departamento\": \"Finanzas\",\n  \"salario\": 850.00\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/empleados",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "empleados"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Empleado 3",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Lucía Paredes\",\n  \"cargo\": \"Gerente de Proyectos\",\n  \"departamento\": \"Operaciones\",\n  \"salario\": 2500.00\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8081/api/empleados",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "empleados"]
+            }
+          }
+        },
+        {
+          "name": "Listar Todos los Empleados",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/empleados",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "empleados"]
+            }
+          }
+        },
+        {
+          "name": "Caso Especial 3 - Salario Mayor a Min",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8081/api/empleados/salario?min=1000",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["api", "empleados", "salario"],
+              "query": [{ "key": "min", "value": "1000" }]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
